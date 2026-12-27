@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# DevOps sensitive files
+*.pem
+*.key
+.env
+.venv/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
